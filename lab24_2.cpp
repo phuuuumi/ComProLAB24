@@ -24,8 +24,25 @@ int main(){
 	line_up.insert(loc,"Oscar");
 	
 	//Write your code here
-	
+	line_up.push_back("Luffy");
+	line_up.push_back("Sanji");
+	line_up.push_back("Nami");
+	for(int i=0; i<2; i++){
+		line_up.erase(line_up.begin());
+	}
+	loc = find(line_up.begin(),line_up.end(),"Luffy");
+	line_up.insert(++loc,"Narutu");
+	line_up.insert(line_up.begin(),"Prayath");
+	line_up.insert(line_up.begin()++,"Tony");
+
+	loc = find(line_up.begin(),line_up.end(),"Bob");
+	line_up.erase(loc);
+
+	for(int i=0; i<3; i++){
+		line_up.erase(line_up.begin());
+	}
 	printList(line_up);
+
 		
 	return 0;
 }
